@@ -1,8 +1,15 @@
-# 🎣 Moonlit Cast
+# 月下垂钓 · Moonlit Cast
 
-A cozy single-file fishing game with a living, painterly lake. No dependencies, no build step — just open `index.html` in any browser and fish. Works fully offline.
+> 孤舟蓑笠翁，独钓寒江雪 — a Chinese ink-wash （水墨） fishing game on rice paper （宣纸）.
 
-Genre: cozy fishing · Tech: vanilla HTML/CSS/JS · Size: ~70 KB · Zero external requests
+**Gu-feng art direction:** layered ink mountains with 皴法 texture strokes and drifting 留白 mist,
+青绿山水 (blue-green landscape) palette, vermilion sun / jade-rabbit moon, pavilion with flying eaves （飞檐）,
+arch bridge, weeping willow, bamboo groves, lotus pond （荷花/莲蓬）, a drifting 乌篷船， distant pagoda,
+red-white koi under the surface, falling petals, rice-paper grain and a mounting frame （装裱）.
+The fisherman wears 蓑衣斗笠 (straw raincoat & bamboo hat) with a wine gourd （酒葫芦） by his creel.
+UI is a handscroll （卷轴） with wooden rollers, a vermilion seal （印章）, vertical calligraphy title,
+and rarity tiers 凡品/良品/珍品/极品/传说. Locations: 柳塘 Willow Pond · 松江 Pine Lake · 枫桥夜泊 Ember Falls.
+Sound: synthesized guqin （古琴） pentatonic plucks over water ambience.
 
 ## How to play
 
